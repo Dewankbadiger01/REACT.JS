@@ -1,12 +1,14 @@
 import React from 'react'
-
+import card from './compoment/card'
 const App = () => {
   return (
     <>
-    <div id='dad'>
-      <h1 id='child1'>dewank</h1>
-      <h2 id='child2'>dewank</h2>
-     
+    <div className='card'>
+      {card()}
+      {card()}
+      
+
+
     </div>
     </>
     
