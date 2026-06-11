@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #f0f0f0;
+}
+
+.parent {
+  min-height: 100vh;
+  display: flex;
+  padding: 30px;
+  background-color: black;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.card{
+  width: 240px;
+  background: white;
+  border-radius: 18px;
+  padding: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+.top{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.company{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.company p{
+  font-size: 12px;
+  color: gray;
+}
+.company img{
+  width: 45px;
+    flex-wrap: wrap;
+  height: 45px;
+  border-radius: 15px;
+  object-fit: cover;
+}
+.save-btn{
+  background: #f1f1f1;
+  border: none;
+  padding: 8px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.center{
+  margin-top: 14px;
+}
+
+.center h2{
+  font-size: 18px;
+}
+
+.tags{
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.tag{
+  font-size: 12px;
+  background: #eef2ff;
+  color: #4f46e5;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+.bottom{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 16px;
+}
+salary h3{
+  font-size: 14px;
+}
+
+.salary p{
+  font-size: 12px;
+  color: gray;
+}
+
+
+.apply-btn{
+  background: black;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.apply-btn:hover{
+  opacity: 0.85;
+}

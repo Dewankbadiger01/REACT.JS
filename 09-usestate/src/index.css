@@ -1,0 +1,23 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: black;
+}
+
+h1 {
+  background-color: rosybrown;
+  width: fit-content;
+  padding: 10px 70px;
+  font-size: 100px;
+  border-radius: 5px;
+  margin: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 20px;
+}
